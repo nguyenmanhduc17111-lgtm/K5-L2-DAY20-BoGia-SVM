@@ -1,0 +1,41 @@
+[
+  {
+    "name": "drivable",
+    "color": "#33ddff",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "lane",
+    "color": "#fa3253",
+    "type": "polyline",
+    "attributes": [
+      {"name": "type", "mutable": false, "input_type": "select", "default_value": "dashed", "values": ["dashed", "solid", "double", "unknown"]},
+      {"name": "color", "mutable": false, "input_type": "select", "default_value": "white", "values": ["white", "yellow", "unknown"]}
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#ffcc33",
+    "type": "rectangle",
+    "attributes": [
+      {"name": "sign_group", "mutable": false, "input_type": "select", "default_value": "unknown", "values": ["prohibitory", "warning", "mandatory", "guide", "auxiliary", "unknown"]}
+    ]
+  },
+  {
+    "name": "traffic_light",
+    "color": "#34d1b7",
+    "type": "rectangle",
+    "attributes": [
+      {"name": "color", "mutable": true, "input_type": "select", "default_value": "unknown", "values": ["red", "yellow", "green", "off", "unknown"]}
+    ]
+  },
+  {
+    "name": "road_arrow",
+    "color": "#b83df5",
+    "type": "polygon",
+    "attributes": [
+      {"name": "direction", "mutable": false, "input_type": "select", "default_value": "straight", "values": ["straight", "left", "right", "straight_left", "straight_right", "u_turn", "unknown"]}
+    ]
+  }
+]

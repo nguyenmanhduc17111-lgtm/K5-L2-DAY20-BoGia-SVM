@@ -1,0 +1,16 @@
+# Anh / video: chi de tren Drive (Private), khong dua len git
+raw/
+frames/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Chi nop theo "Goi nop" cua lab; file noi bo giu tren may / Drive
+huong_dan_*
+prelabel/*/

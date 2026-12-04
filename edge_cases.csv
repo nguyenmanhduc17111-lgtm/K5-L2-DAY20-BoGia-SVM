@@ -1,0 +1,7 @@
+case_id,clip_id,frames,description,ann1_label,ann2_label,ann3_label,type_ABCD,cr_id,resolution
+EC01,c02,f001-f020,"Vạch đứt rất mờ, chỉ còn vài đoạn; không rõ có gán lane hay không",,,,,,
+EC02,c08,f007-f019,"Bảng điện tử chỉ đường (LED xanh) trên giá: có tính traffic_sign không, nhóm biển nào",,,,,,
+EC03,c06,f001-f020,"Đèn ban đêm bị lóa, khó phân biệt xanh / tắt; có đèn đếm ngược",,,,,,
+EC04,c07,f001-f020,"Hẻm không có mép đường rõ, xe máy đỗ hai bên: ranh giới drivable",,,,,,
+EC05,c02,f001-f020,"Xe máy che vạch nhiều frame liên tiếp: giữ ID hay mở track mới",,,,,,
+EC06,c02;c05,f011,"Mask2Former cắt drivable vòng quanh xe máy / ô tô; có tính phần mặt đường bị xe che là drivable không",,,,,,
