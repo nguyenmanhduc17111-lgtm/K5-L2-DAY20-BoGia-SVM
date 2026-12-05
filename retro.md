@@ -24,27 +24,27 @@ Mỗi người tự viết 3 câu của mình (bài cá nhân). Phần "Gợi ý
 
 ---
 
-## Nguyễn Mạnh Đức
+## Nguyễn Mạnh Đức — 2A202603153
 1. F1 `drivable` chỉ 0.33, dù tưởng đây là lớp dễ nhất. Hoặc biển ở c02 chỉ 0.04.
 2. Quy tắc 7, vạch đứt là một track. Nó làm F1 `lane` của ann1 so với gold tăng 0.00 → 0.76.
 3. Chọn video có giấy phép CC rõ ràng ngay từ đầu, và chọn overlap clip ít vật nhỏ ở xa.
 
-## Chu Việt Hùng
+## Chu Việt Hùng — 2A202603203
 1.
 2.
 3.
 
-## Bùi Công Đạt
+## Bùi Công Đạt — 2A202603068
 1.
 2.
 3.
 
-## Ngọ Đức Trinh
+## Ngọ Đức Trinh — 2A202603088
 1.
 2.
 3.
 
-## Đặng Hoàng Gia
+## Đặng Hoàng Gia — 2A202603065
 1.
 2.
 3.
