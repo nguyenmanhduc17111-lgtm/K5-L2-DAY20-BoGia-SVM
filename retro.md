@@ -35,9 +35,9 @@ Mỗi người tự viết 3 câu của mình (bài cá nhân). Phần "Gợi ý
 3.
 
 ## Bùi Công Đạt
-1.
-2.
-3.
+1. F1 `traffic_sign` ở c02 chỉ 0.04 làm tôi bất ngờ nhất. Mỗi người gán số biển rất khác nhau vì v0 chưa nói rõ có gán biển nhỏ, ở xa hay không.
+2. Quy tắc 7 thay đổi rõ nhất: v1 quy định một vạch đứt là một track. F1 `lane` của ann1 so với gold tăng từ 0.00 lên 0.76 ở c02 và từ 0.65 lên 0.93 ở c05.
+3. Nếu thu thập lại, tôi sẽ ghi nguồn và giấy phép từng clip ngay khi chọn dữ liệu; đồng thời thống nhất cách xử lý biển nhỏ, vạch đứt và cách dùng Track trước khi gán overlap.
 
 ## Ngọ Đức Trinh
 1.
