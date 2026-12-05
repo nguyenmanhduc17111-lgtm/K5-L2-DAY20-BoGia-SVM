@@ -28,10 +28,12 @@ ap.add_argument("--drivable", default="ann1")
 ap.add_argument("--lane", default="ann3")
 ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
 ap.add_argument("--out", required=True)
+ap.add_argument("--min-votes", type=int, default=1, help="giu vat khi >= so nguoi nay cung gan (ban chot: 2)")
+ap.add_argument("--name", default="gold_draft")
 a = ap.parse_args()
 
 root = Path(a.root)
-files = sorted((root / "cvat_export").glob(f"teamA_{a.clip}_ann*.xml")) if not a.anns else [Path(f) for f in a.anns]
+files = sorted((root / "cvat_export").glob(f"teamA_{a.clip}_ann[0-9].xml")) if not a.anns else [Path(f) for f in a.anns]
 data, size = {}, 20
 for f in files:
     name = f.stem.split("_")[-1]
@@ -68,10 +70,12 @@ def sim(t1, t2, kind):
 
 
 def merge_attr(vals):
-    real = sorted({v for v in vals if v and v != "unknown"})
+    from collections import Counter
+    real = Counter(v for v in vals if v and v != "unknown")
     if not real:
         return "unknown", False
-    return real[0], len(real) > 1
+    top = real.most_common()
+    return top[0][0], len(top) > 1
 
 
 for lab in ("traffic_sign", "traffic_light", "road_arrow"):
@@ -81,7 +85,7 @@ for lab in ("traffic_sign", "traffic_light", "road_arrow"):
         for k, t in tracks(n, lab):
             best, bs = None, 0.0
             for g in groups:
-                if any(m == n for m, _ in g):
+                if any(m == n and set(data[m][kk]["frames"]) & set(t["frames"]) for m, kk in g):
                     continue
                 s = max(sim(data[m][kk], t, t["kind"]) for m, kk in g)
                 if s > bs:
@@ -93,9 +97,13 @@ for lab in ("traffic_sign", "traffic_light", "road_arrow"):
     for g in groups:
         ts = [data[m][k] for m, k in g]
         kind = ts[0]["kind"]
-        who = "+".join(m for m, _ in g)
+        who = "+".join(sorted({m for m, _ in g}))
         frs = sorted(set().union(*[t["frames"] for t in ts]))
-        if lab == "road_arrow" and len(g) < len(data):
+        votes = len({m for m, _ in g})
+        if votes < a.min_votes:
+            notes.append((frs[0], frs[-1], lab, f"chi {who} gan (track {g[0][1]}): BO (duoi {a.min_votes} nguoi)"))
+            continue
+        if lab == "road_arrow" and votes < len(data) and a.min_votes <= 1:
             notes.append((frs[0], frs[-1], lab, f"chi {who} gan (track {g[0][1]}): BO khoi ban nhap; them lai neu dung la mu ten son (quy tac 11)"))
             continue
         out, conflict = {}, set()
@@ -110,7 +118,7 @@ for lab in ("traffic_sign", "traffic_light", "road_arrow"):
                     conflict.add(f"{key}: " + " / ".join(sorted({h[1].get(key) for h in have})))
             out[f] = (geom, attrs)
         gold.append((lab, kind, out))
-        if len(g) < len(data):
+        if votes < len(data) and a.min_votes <= 1:
             notes.append((frs[0], frs[-1], lab, f"chi {who} gan (track {g[0][1]}): giu hay xoa?"))
         if conflict:
             notes.append((frs[0], frs[-1], lab, f"{who} khac thuoc tinh: " + "; ".join(sorted(conflict))))
@@ -122,7 +130,7 @@ for lab in ("traffic_sign", "traffic_light", "road_arrow"):
 xr = ET.Element("annotations")
 ET.SubElement(xr, "version").text = "1.1"
 mt = ET.SubElement(ET.SubElement(xr, "meta"), "task")
-ET.SubElement(mt, "name").text = f"teamA_{a.clip}_gold_draft"
+ET.SubElement(mt, "name").text = f"teamA_{a.clip}_{a.name}"
 ET.SubElement(mt, "size").text = str(size)
 for tid, (lab, kind, frames) in enumerate(gold):
     tr = ET.SubElement(xr, "track", id=str(tid), label=lab, source="manual")
@@ -145,10 +153,10 @@ for tid, (lab, kind, frames) in enumerate(gold):
                 ET.SubElement(s2, "attribute", name=k2).text = v
 out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
 ET.indent(xr)
-ET.ElementTree(xr).write(out / f"teamA_{a.clip}_gold_draft.xml", encoding="utf-8", xml_declaration=True)
+ET.ElementTree(xr).write(out / f"teamA_{a.clip}_{a.name}.xml", encoding="utf-8", xml_declaration=True)
 
 lines = [f"## {a.clip}: cho can Reviewer duyet ({len(notes)})", "",
-         f"Ban nhap: `teamA_{a.clip}_gold_draft.xml` ({len(gold)} track). Nguoi gan: {', '.join(data)}.", "",
+         f"File: `teamA_{a.clip}_{a.name}.xml` ({len(gold)} track). Nguoi gan: {', '.join(data)}.", "",
          "| # | Frame | Lop | Can xem | Quyet dinh |", "|---|---|---|---|---|"]
 for i, (f0, f1, lab, txt) in enumerate(sorted(notes, key=lambda x: (x[2], x[0])), 1):
     lines.append(f"| {i} | f{f0:02d}–f{f1:02d} | {lab} | {txt} | |")
