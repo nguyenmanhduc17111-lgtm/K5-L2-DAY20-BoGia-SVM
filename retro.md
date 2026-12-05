@@ -40,10 +40,9 @@ Mỗi người tự viết 3 câu của mình (bài cá nhân). Phần "Gợi ý
 3. Nếu thu thập lại, tôi sẽ ghi nguồn và giấy phép từng clip ngay khi chọn dữ liệu; đồng thời thống nhất cách xử lý biển nhỏ, vạch đứt và cách dùng Track trước khi gán overlap.
 
 ## Ngọ Đức Trinh
-1.
-2.
-3.
-
+1. Bất ngờ nhất là `lane`: F1 trung bình chỉ 0.23 (c02) và 0.32 (c05), ID switch 14 ở c02, nhưng khi vạch đã ghép được thì chỉ lệch 2–3 px và kappa loại / màu vạch đều 1.00. Tức là cả nhóm vẽ vạch rất trùng nhau, chỉ khác nhau ở cách chia track (mỗi đoạn sơn một track hay cả vạch đứt một track), chứ không phải vẽ sai vị trí.
+2. Quy tắc 6 về `drivable` thay đổi nhiều nhất : ở v0, ann1 và ann2 khớp hoàn toàn (F1 1.00) nhưng ann3 chỉ vẽ làn xe mình nên F1 với cả hai người đều 0.00, kéo trung bình xuống 0.33 ở cả c02 và c05. V1 chốt `drivable` là cả mặt đường cùng chiều và vẽ qua xe.
+3. Nếu thu thập lại, nhóm nên loại sớm video có watermark hoặc chữ in ở đáy hình (c08, c10) và dashcam in GPS (c01)
 ## Đặng Hoàng Gia
 1.
 2.
