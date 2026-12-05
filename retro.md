@@ -30,9 +30,9 @@ Mỗi người tự viết 3 câu của mình (bài cá nhân). Phần "Gợi ý
 3. Chọn video có giấy phép CC rõ ràng ngay từ đầu, và chọn overlap clip ít vật nhỏ ở xa.
 
 ## Chu Việt Hùng
-1.
-2.
-3.
+1.Kappa màu đèn ở c05 chỉ đạt -0.23 làm tôi bất ngờ nhất, dù khung cảnh có đèn ban ngày khá rõ nhưng cách đọc/gán màu và để unknown khiến kết quả lệch hẳn giữa các người gán.
+2.Quy tắc 9 thay đổi rõ nhất: v1 bắt điền thuộc tính khi nhìn rõ thay vì để unknown tràn lan như v0, giúp giảm hẳn mâu thuẫn nhóm thuộc tính.
+3.Nếu thu thập lại, tôi sẽ ưu tiên chọn các clip ít xe cộ che khuất nặng và ít cảnh giao lộ phức tạp làm overlap clip, đồng thời quy định rõ cách xử lý vật thể bị che tạm thời ngay từ đầu để tránh mở track lung tung.
 
 ## Bùi Công Đạt
 1. F1 `traffic_sign` ở c02 chỉ 0.04 làm tôi bất ngờ nhất. Mỗi người gán số biển rất khác nhau vì v0 chưa nói rõ có gán biển nhỏ, ở xa hay không.
