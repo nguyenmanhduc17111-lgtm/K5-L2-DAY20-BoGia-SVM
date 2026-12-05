@@ -1,1 +1,73 @@
 sample_id,clip_id,frame,track_id,class,qc_code,severity,description,reviewer
+S001,c01,f015,3,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S002,c01,f019,6,lane,QCV-23,nhẹ,tâm nhảy 32 px ở frame 015,auto; Trinh duyệt
+S003,c01,f015,5,lane,OK,,,auto; Trinh duyệt
+S004,c01,f002,4,lane,QCV-23,nhẹ,tâm nhảy 41 px ở frame 004,auto; Trinh duyệt
+S005,c01,f013,2,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S006,c01,f005,0,drivable,QCV-23,nhẹ,tâm nhảy 54 px ở frame 004,auto; Trinh duyệt
+S007,c01,f018,4,lane,QCV-23,nhẹ,tâm nhảy 41 px ở frame 004,auto; Trinh duyệt
+S008,c01,f014,3,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S009,c02,f019,0,drivable,OK,,,auto; Trinh duyệt
+S010,c02,f003,1,lane,OK,,,auto; Trinh duyệt
+S011,c02,f011,2,lane,OK,,,auto; Trinh duyệt
+S012,c02,f016,6,traffic_sign,OK,,,auto; Trinh duyệt
+S013,c02,f020,3,traffic_sign,OK,,,auto; Trinh duyệt
+S014,c02,f003,4,traffic_sign,QCV-21,chính,track chỉ sống 1 frame: kiểm xem có bị tách ID,auto; Trinh duyệt
+S015,c02,f003,4,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S016,c02,f014,5,traffic_sign,QCV-21,chính,track chỉ sống 1 frame: kiểm xem có bị tách ID,auto; Trinh duyệt
+S017,c02,f014,5,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S018,c02,f003,0,drivable,OK,,,auto; Trinh duyệt
+S019,c03,f014,7,traffic_light,,,color = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S020,c03,f014,3,traffic_sign,OK,,,auto; Trinh duyệt
+S021,c03,f019,4,traffic_sign,QCV-23,nhẹ,tâm nhảy 35 px ở frame 009,auto; Trinh duyệt
+S022,c03,f009,10,road_arrow,OK,,,auto; Trinh duyệt
+S023,c03,f014,8,traffic_light,,,color = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S024,c03,f005,2,traffic_sign,OK,,,auto; Trinh duyệt
+S025,c03,f002,6,traffic_light,QCV-22,chính,color đổi red→unknown→red quanh frame 006,auto; Trinh duyệt
+S026,c03,f015,12,lane,OK,,,auto; Trinh duyệt
+S027,c05,f019,14,traffic_light,QCV-22,chính,color đổi off→green→off quanh frame 002,auto; Trinh duyệt
+S028,c05,f019,14,traffic_light,QCV-23,nhẹ,tâm nhảy 77 px ở frame 011,auto; Trinh duyệt
+S029,c05,f002,4,traffic_sign,OK,,,auto; Trinh duyệt
+S030,c05,f017,11,traffic_light,OK,,,auto; Trinh duyệt
+S031,c05,f005,2,lane,OK,,,auto; Trinh duyệt
+S032,c05,f020,8,traffic_sign,OK,,,auto; Trinh duyệt
+S033,c05,f013,0,drivable,OK,,,auto; Trinh duyệt
+S034,c05,f002,1,lane,OK,,,auto; Trinh duyệt
+S035,c05,f019,15,traffic_light,,,color = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S036,c07,f006,1,lane,OK,,,auto; Trinh duyệt
+S037,c07,f005,0,drivable,OK,,,auto; Trinh duyệt
+S038,c07,f001,1,lane,OK,,,auto; Trinh duyệt
+S039,c07,f015,1,lane,OK,,,auto; Trinh duyệt
+S040,c07,f012,1,lane,OK,,,auto; Trinh duyệt
+S041,c07,f008,1,lane,OK,,,auto; Trinh duyệt
+S042,c07,f019,0,drivable,OK,,,auto; Trinh duyệt
+S043,c07,f018,0,drivable,OK,,,auto; Trinh duyệt
+S044,c08,f019,17,traffic_sign,OK,,,auto; Trinh duyệt
+S045,c08,f016,16,traffic_sign,QCV-23,nhẹ,tâm nhảy 31 px ở frame 013,auto; Trinh duyệt
+S046,c08,f010,14,traffic_sign,QCV-23,nhẹ,tâm nhảy 37 px ở frame 014,auto; Trinh duyệt
+S047,c08,f006,12,traffic_sign,QCV-23,nhẹ,tâm nhảy 43 px ở frame 015,auto; Trinh duyệt
+S048,c08,f019,18,traffic_sign,OK,,,auto; Trinh duyệt
+S049,c08,f013,6,traffic_sign,QCV-23,nhẹ,tâm nhảy 43 px ở frame 013,auto; Trinh duyệt
+S050,c08,f005,3,traffic_sign,QCV-23,nhẹ,tâm nhảy 31 px ở frame 005,auto; Trinh duyệt
+S051,c08,f014,10,traffic_sign,QCV-23,nhẹ,tâm nhảy 30 px ở frame 013,auto; Trinh duyệt
+S052,c09,f002,1,lane,OK,,,auto; Trinh duyệt
+S053,c09,f005,0,drivable,OK,,,auto; Trinh duyệt
+S054,c09,f001,2,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S055,c09,f001,2,traffic_sign,QCV-23,nhẹ,tâm nhảy 76 px ở frame 002,auto; Trinh duyệt
+S056,c09,f009,4,lane,QCV-23,nhẹ,tâm nhảy 46 px ở frame 017,auto; Trinh duyệt
+S057,c09,f002,3,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S058,c09,f002,3,traffic_sign,QCV-23,nhẹ,tâm nhảy 79 px ở frame 002,auto; Trinh duyệt
+S059,c09,f013,1,lane,OK,,,auto; Trinh duyệt
+S060,c09,f003,1,lane,OK,,,auto; Trinh duyệt
+S061,c09,f017,1,lane,OK,,,auto; Trinh duyệt
+S062,c10,f005,0,drivable,OK,,,auto; Trinh duyệt
+S063,c10,f015,11,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S064,c10,f016,10,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S065,c10,f016,10,traffic_sign,QCV-23,nhẹ,tâm nhảy 38 px ở frame 020,auto; Trinh duyệt
+S066,c10,f011,8,lane,OK,,,auto; Trinh duyệt
+S067,c10,f003,6,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S068,c10,f003,6,traffic_sign,QCV-23,nhẹ,tâm nhảy 51 px ở frame 002,auto; Trinh duyệt
+S069,c10,f002,5,traffic_sign,,,sign_group = unknown: điền nếu nhìn rõ (v1 quy tắc 9),auto; Trinh duyệt
+S070,c10,f002,5,traffic_sign,QCV-23,nhẹ,tâm nhảy 50 px ở frame 002,auto; Trinh duyệt
+S071,c10,f011,2,lane,OK,,,auto; Trinh duyệt
+S072,c10,f006,9,lane,OK,,,auto; Trinh duyệt

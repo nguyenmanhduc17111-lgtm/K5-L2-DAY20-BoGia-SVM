@@ -2,7 +2,7 @@
 
 Nhóm BoGia: Nguyễn Mạnh Đức (data lead, ann1) · Chu Việt Hùng (ann2) · Bùi Công Đạt (ann3) · Ngọ Đức Trinh (reviewer) · Đặng Hoàng Gia (guideline owner)
 
-**Ảnh / video (Private, chỉ nhóm và giảng viên):** _Drive: (dán link)_ — repo này không chứa ảnh.
+**Ảnh / video (Private, chỉ nhóm và giảng viên):** [Drive của nhóm](https://drive.google.com/drive/folders/1dgDignNaTJ5xbV8MmudkbIc0crTnQz-R) — repo này không chứa ảnh.
 
 | Thư mục / file | Nội dung |
 |---|---|

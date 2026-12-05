@@ -1,7 +1,12 @@
 case_id,clip_id,frames,description,ann1_label,ann2_label,ann3_label,type_ABCD,cr_id,resolution
-EC01,c02,f001-f020,"Vạch đứt rất mờ, chỉ còn vài đoạn; không rõ có gán lane hay không",,,,,,
-EC02,c08,f007-f019,"Bảng điện tử chỉ đường (LED xanh) trên giá: có tính traffic_sign không, nhóm biển nào",,,,,,
-EC03,c06,f001-f020,"Đèn ban đêm bị lóa, khó phân biệt xanh / tắt; có đèn đếm ngược",,,,,,
-EC04,c07,f001-f020,"Hẻm không có mép đường rõ, xe máy đỗ hai bên: ranh giới drivable",,,,,,
-EC05,c02,f001-f020,"Xe máy che vạch nhiều frame liên tiếp: giữ ID hay mở track mới",,,,,,
-EC06,c02;c05,f011,"Mask2Former cắt drivable vòng quanh xe máy / ô tô; có tính phần mặt đường bị xe che là drivable không",,,,,,
+EC01,c02,f001-f020,"Vạch đứt mờ, nhiều xe máy che: gán lane thế nào (một vật là từng đoạn sơn hay cả vạch)","lane: 8 track ngắn, mỗi đoạn sơn 1 track (2 vạch)","lane: 26 hình rời 1 frame (vẽ Shape)","lane: 2 track, mỗi vạch 1 track suốt clip",B,,"v1 quy tắc 7: một vạch đứt = một track; không outside khi từng đoạn sơn ra khỏi khung"
+EC02,c08,f007-f019,"Bảng điện tử / biển chỉ đường nền xanh trên giá: có tính traffic_sign không, nhóm nào",-,-,"c08 chỉ ann3 gán: 87 hình guide, 195 hình prohibitory (chưa kiểm riêng bảng LED)",B,,"v1 quy tắc 10: biển chỉ hướng / địa danh nền xanh và bảng LED chỉ đường → traffic_sign, sign_group = guide"
+EC03,c06,f001-f020,"Đèn ban đêm bị lóa, khó phân biệt xanh / tắt; có đèn đếm ngược",-,-,-,C,,"c06 không gán trong buổi (8/10 clip). Quy tắc 9: đèn lóa không nhận ra màu → unknown"
+EC04,c07,f001-f020,"Hẻm không có mép đường rõ, xe máy đỗ hai bên: ranh giới drivable",-,-,"drivable: chỉ phần giữa hẻm, x ≈ 269–672 ở f011 (c07 chỉ ann3 gán)",B,,"v1 quy tắc 6: cả mặt hẻm, vẽ qua xe máy đỗ; không tính vỉa hè / bậc nhà"
+EC05,c02,f001-f020,"Xe máy che vạch nhiều frame liên tiếp: giữ ID hay mở track mới","mở track mới cho mỗi đoạn sơn","mỗi frame 1 hình (không có ID)","giữ 1 ID cho cả vạch",B,,"v0 quy tắc 2 (che ≤ 5 frame giữ ID) + v1 quy tắc 7"
+EC06,c02;c05,f001-f020,"drivable: vẽ cả mặt đường hay chỉ làn của xe mình; có vẽ qua xe che không","cả mặt đường (c02 x 0–1102 ở f001)","gần cả mặt đường (c02 x 300–1279)","chỉ làn xe mình (c02 x 407–864)",B,,"v1 quy tắc 6: drivable = cả mặt đường cùng chiều, vẽ qua xe. F1 drivable v0 = 0.33"
+EC07,c02,f001-f020,"Biển nhỏ / ở xa: có gán không","traffic_sign: 1 hình (f015)","traffic_sign: 37 hình","traffic_sign: 65 hình (8 track)",B,,"v1 quy tắc 8: gán mọi biển ≥ 12×12 px. F1 traffic_sign v0 c02 = 0.04"
+EC08,c05,f011,"Đèn dưới nắng gắt: bóng không sáng rõ, khó phân biệt xanh / tắt","color: green 3, unknown 2","color: off 4, green 2, unknown 2","color: off 5, unknown 3",C,,"v1 quy tắc 9: chỉ điền màu khi thấy bóng đang sáng; không chắc → unknown. Kappa màu đèn v0 c05 = 0.23"
+EC09,c02,f015-f020,"Cùng một biển, khác sign_group","sign_group: warning",-,"sign_group: guide",A,,"Theo QCVN 41: xem hình dạng / màu (tam giác viền đỏ = warning; nền xanh chữ nhật = guide); team-gold chốt theo đa số"
+EC10,c02,f011-f014;f020,"Đoạn vạch đứt ngắn bị pre-label SAM3 gán road_arrow","road_arrow: giữ 2 track của máy",-,-,A,,"v1 quy tắc 11: road_arrow chỉ cho mũi tên sơn có đầu mũi tên; team-gold bỏ"
+EC11,c07,f011,"Biển tròn xanh ghi số hẻm trên cột: có tính traffic_sign không",-,-,"không gán (c07 chỉ ann3 gán)",B,,"v1 quy tắc 10: biển tên đường / số nhà / số hẻm không gán traffic_sign"

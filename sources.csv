@@ -1,11 +1,11 @@
 clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
 c01,v01.mp4,dashcam_nguoi_than,,được phép dùng,2025-01-05,,,vach_ro,ngay,no,dashcam VIETMAP G39 in ngay gio + TOA DO GPS + toc do o day hinh -> vung khong gan; PHAI CHE GPS khi dua anh ra ngoai
 c02,v02.mp4,dashcam_nguoi_than,,được phép dùng,2026-10-14,,,hem_vach_mo,ngay,yes,giao lo khong den vach mo; nhieu xe may che; dong ngay gio goc duoi trai + nap capo tim + phan chieu kinh -> vung khong gan
-c03,v03.mp4,,,được phép dùng,,,,nhieu_bien,ngay,no,
-c04,v04.mp4,,,được phép dùng,,,,nhieu_bien;vach_ro,ngay,no,
+c03,v03.mp4,creative_commons,,được phép dùng,,,,nhieu_bien,ngay,no,
+c04,v04.mp4,creative_commons,,được phép dùng,,,,nhieu_bien;vach_ro,ngay,no,
 c05,v05.mp4,creative_commons,https://www.youtube.com/watch?v=l-cQOa5K2X0 (Raw Hanoi Sounds),được phép dùng,,,00:39:20,giao_lo_den,ngay,yes,
 c06,v06.mp4,creative_commons,https://www.youtube.com/watch?v=7Wh8_eiGL5Q (TranThiet tvSangtaobanghe),được phép dùng,,,00:12:20,giao_lo_den,dem,no,
 c07,v07.mp4,creative_commons,https://www.youtube.com/watch?v=xEk8hHKcA3k (Cait & Ky In The Sky),được phép dùng,,,00:00:10,hem_vach_mo,ngay,no,
 c08,v08.mp4,creative_commons,https://www.youtube.com/watch?v=feFXzWwILuo (DVK Journey),được phép dùng,,TP.HCM,00:13:24,nhieu_bien;vach_ro,ngay,no,watermark DVK JOURNEY o giua duoi hinh -> vung khong gan
-c09,v09.mp4,,,được phép dùng,,,,vach_ro,ngay,no,
-c10,v10.mp4,,,được phép dùng,,TP.HCM,,vach_ro,ngay,no,watermark DVK JOURNEY giua duoi hinh -> vung khong gan; CUNG KENH voi c08 - kiem tra khong trung video
+c09,v09.mp4,creative_commons,,được phép dùng,,,,vach_ro,ngay,no,
+c10,v10.mp4,creative_commons,,được phép dùng,,TP.HCM,,vach_ro,ngay,no,watermark DVK JOURNEY giua duoi hinh -> vung khong gan; CUNG KENH voi c08 - kiem tra khong trung video
